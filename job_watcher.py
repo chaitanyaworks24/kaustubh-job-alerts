@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Job watcher for Kaustubh: finds Product Manager / APM, Product & Business
-Analyst, Category and Growth roles in major Indian cities and remote India.
+Analyst, Category and Operations roles anywhere in India and remote India.
 New ones are sent to Telegram.
 
 Usage:
@@ -371,21 +371,32 @@ SOURCES = {
 
 # ---------- filtering ----------
 
+def normalize(text):
+    """Lowercase, punctuation to spaces: "Assistant Manager - Operations" and "Assistant Manager, Operations" match alike."""
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).split())
+
+
 def term_pattern(term):
-    return re.compile(r"(?<![a-z0-9])%s(?![a-z0-9])" % re.escape(term.lower()))
+    return re.compile(r"(?<![a-z0-9])%s(?![a-z0-9])" % re.escape(normalize(term)))
+
+
+def has_term(text, terms):
+    return any(term_pattern(t).search(text) for t in terms)
 
 
 def location_label(j, config):
-    """Returns a display label if the job is in a wanted city or remote-for-India, else None."""
-    loc = j["location"].lower()
-    india_ok = j["source"] == "himalayas" or any(t in loc for t in config["locations"]["remote_ok"])
+    """Returns a display label if the job is anywhere in India or remote-for-India, else None."""
+    loc = normalize(j["location"])
+    india_ok = j["source"] == "himalayas" or has_term(loc, config["locations"]["remote_ok"])
     if j["remote_board"]:
         return j["location"] if india_ok else None  # remote, but maybe restricted to other countries
     if "remote" in loc and india_ok:
         return "Remote (India)"
     for city, aliases in config["locations"]["cities"].items():
-        if any(a in loc for a in aliases):
+        if has_term(loc, aliases):
             return city
+    if has_term(loc, config["locations"]["other_india"]):  # rest of India: show the first place listed
+        return j["location"].split(";")[0].strip() or "India"
     return None
 
 
@@ -403,7 +414,7 @@ def filter_jobs(jobs, config):
     exclude = [term_pattern(t) for t in config["title_exclude"]]
     kept = {}
     for j in jobs:
-        title = j["title"].lower()
+        title = normalize(j["title"])
         if not any(p.search(title) for p in include) or any(p.search(title) for p in exclude):
             continue
         place = location_label(j, config)

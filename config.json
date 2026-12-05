@@ -26,39 +26,112 @@
         "gurugram",
         "gurgaon",
         "delhi",
-        "noida"
+        "noida",
+        "new delhi",
+        "faridabad",
+        "ghaziabad",
+        "greater noida"
       ],
       "Hyderabad": [
         "hyderabad"
+      ],
+      "Chennai": [
+        "chennai"
+      ],
+      "Kolkata": [
+        "kolkata"
+      ],
+      "Ahmedabad": [
+        "ahmedabad",
+        "gandhinagar"
+      ],
+      "Jaipur": [
+        "jaipur"
+      ],
+      "Chandigarh": [
+        "chandigarh",
+        "mohali",
+        "panchkula"
+      ],
+      "Kochi": [
+        "kochi",
+        "cochin"
+      ],
+      "Indore": [
+        "indore"
       ]
-    }
+    },
+    "other_india": [
+      "india",
+      "pan india",
+      "coimbatore",
+      "lucknow",
+      "bhubaneswar",
+      "bhubaneshwar",
+      "nagpur",
+      "vadodara",
+      "surat",
+      "visakhapatnam",
+      "vishakhapatnam",
+      "vizag",
+      "thiruvananthapuram",
+      "trivandrum",
+      "goa",
+      "mysuru",
+      "mysore",
+      "bhopal",
+      "patna",
+      "dehradun",
+      "guwahati",
+      "ranchi",
+      "raipur",
+      "mangaluru",
+      "mangalore",
+      "nashik",
+      "aurangabad",
+      "rajkot",
+      "ludhiana",
+      "amritsar",
+      "kanpur",
+      "varanasi",
+      "madurai",
+      "vijayawada",
+      "hubli",
+      "karnataka",
+      "maharashtra",
+      "tamil nadu",
+      "telangana",
+      "kerala",
+      "gujarat",
+      "rajasthan",
+      "haryana",
+      "west bengal",
+      "uttar pradesh",
+      "andhra pradesh",
+      "madhya pradesh",
+      "punjab",
+      "odisha",
+      "bihar"
+    ]
   },
   "title_include": [
-    "product manager",
     "associate product manager",
     "apm",
-    "product owner",
+    "product manager",
     "product analyst",
-    "product operations",
     "business analyst",
-    "category manager",
     "category analyst",
-    "category lead",
-    "growth manager",
-    "growth analyst",
-    "growth",
-    "crm",
-    "lifecycle",
-    "retention",
-    "engagement manager",
-    "program manager",
-    "strategy",
+    "associate category manager",
+    "category manager",
+    "category operations",
+    "associate manager operations",
+    "assistant manager operations",
+    "asst manager operations",
+    "associate operations manager",
+    "assistant operations manager",
     "business operations",
     "bizops",
-    "strategy & operations",
-    "strategy and operations",
-    "business manager",
-    "business development manager"
+    "business development associate"
   ],
   "title_exclude": [
     "senior director",
@@ -126,7 +199,10 @@
         "product analyst",
         "business analyst",
         "category manager",
-        "growth manager"
+        "category analyst",
+        "business operations",
+        "operations manager",
+        "business development associate"
       ]
     },
     "hirist": {
@@ -137,7 +213,8 @@
       "queries": [
         "product manager",
         "product analyst",
-        "business analyst"
+        "business analyst",
+        "business operations"
       ]
     },
     "linkedin": {
@@ -149,10 +226,15 @@
       ],
       "queries": [
         "product manager",
+        "associate product manager",
         "product analyst",
         "business analyst",
         "category manager",
-        "growth manager"
+        "category analyst",
+        "category operations",
+        "business operations",
+        "operations manager",
+        "business development associate"
       ]
     },
     "naukri": {
@@ -164,10 +246,15 @@
       ],
       "queries": [
         "product manager",
+        "associate product manager",
         "product analyst",
         "business analyst",
         "category manager",
-        "growth manager"
+        "category analyst",
+        "category operations",
+        "business operations",
+        "operations manager",
+        "business development associate"
       ]
     },
     "indeed": {
@@ -175,16 +262,15 @@
       "hours_old": 24,
       "results_wanted": 30,
       "locations": [
-        "Bengaluru",
-        "Mumbai",
-        "Pune",
-        "Gurugram",
-        "Hyderabad"
+        "India"
       ],
       "queries": [
         "product manager",
         "product analyst",
-        "business analyst"
+        "business analyst",
+        "category manager",
+        "business operations",
+        "operations manager"
       ]
     },
     "glassdoor": {
@@ -193,16 +279,15 @@
       "hours_old": 24,
       "results_wanted": 30,
       "locations": [
-        "Bengaluru",
-        "Mumbai",
-        "Pune",
-        "Gurugram",
-        "Hyderabad"
+        "India"
       ],
       "queries": [
         "product manager",
         "product analyst",
-        "business analyst"
+        "business analyst",
+        "category manager",
+        "business operations",
+        "operations manager"
       ]
     },
     "himalayas": {
@@ -211,8 +296,9 @@
         "product manager",
         "product analyst",
         "business analyst",
-        "growth manager",
-        "category manager"
+        "category manager",
+        "business operations",
+        "operations manager"
       ]
     },
     "workday": {
@@ -221,7 +307,8 @@
         "product manager",
         "product analyst",
         "business analyst",
-        "growth"
+        "category manager",
+        "operations"
       ],
       "regions": [
         "India"

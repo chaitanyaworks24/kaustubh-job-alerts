@@ -1,10 +1,10 @@
 # Kaustubh's Job Alerts
 
-Checks every 2 hours for **Product Manager / APM, Product Analyst, Business Analyst, Category, Growth/CRM and Business Operations** roles, and sends new ones to Telegram (@JobFindet_bot), newest first.
+Checks every 2 hours for these roles: **Associate Product Manager, Product Manager, Product Analyst, Business Analyst, Category Analyst, (Associate) Category Manager, Associate/Assistant Manager – Category Operations, Associate/Assistant Manager – Operations, (Associate) Business Operations Manager and Business Development Associate**, and sends new ones to Telegram (@JobFindet_bot), newest first.
 
-**Locations:** Bengaluru, Mumbai, Pune, Delhi NCR, Hyderabad, and remote jobs open to India. Edit `locations` in `config.json` to change these.
+**Locations:** anywhere in India (PAN India), plus remote jobs open to India. Edit `title_include` and `locations` in `config.json` to change these.
 
-**Level:** skips Director/VP/Head, Senior PM and non-product roles (engineering, design, HR, finance, sales).
+**Level:** skips Director/VP/Head, Senior PM and non-product roles (engineering, design, HR, finance, sales, warehouse/store/field operations).
 
 ## Where it looks
 
