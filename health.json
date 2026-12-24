@@ -1,163 +1,163 @@
 {
  "day": {
   "date": "2026-12-24",
-  "runs": 1,
-  "sent": 30
+  "runs": 2,
+  "sent": 64
  },
  "sources": {
   "ashby": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "greenhouse": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "himalayas": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "himalayas/business analyst": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "himalayas/category manager": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "himalayas/growth manager": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "himalayas/product analyst": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "himalayas/product manager": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "hirist": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "iimjobs": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "indeed": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "lever": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "linkedin": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "naukri": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "workday": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "workday/Adobe": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Barclays": {
    "alerted": true,
-   "fail_streak": 4,
+   "fail_streak": 5,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-22T21:37:53.976855+00:00"
   },
   "workday/Citi": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Equifax": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Gartner": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Lowe's": {
    "alerted": true,
-   "fail_streak": 52,
+   "fail_streak": 53,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-03T21:42:22.601521+00:00"
   },
   "workday/Mastercard": {
    "alerted": true,
-   "fail_streak": 4,
+   "fail_streak": 5,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-22T21:37:53.976855+00:00"
   },
   "workday/NVIDIA": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Nike": {
    "alerted": true,
-   "fail_streak": 35,
+   "fail_streak": 36,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-11T06:03:06.491511+00:00"
   },
   "workday/PayPal": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Philips": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
@@ -165,37 +165,37 @@
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-12-24T00:38:53.476600+00:00"
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   },
   "workday/Target": {
    "alerted": true,
-   "fail_streak": 4,
+   "fail_streak": 5,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-22T21:37:53.976855+00:00"
   },
   "workday/Thomson Reuters": {
    "alerted": true,
-   "fail_streak": 14,
+   "fail_streak": 15,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-19T23:17:15.832867+00:00"
   },
   "workday/Wolters Kluwer": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Workday": {
    "alerted": true,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-01T22:58:53.786618+00:00"
   },
   "workday/Zendesk": {
-   "alerted": true,
-   "fail_streak": 3,
-   "last_error": "HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-23T02:44:18.133624+00:00"
+   "alerted": false,
+   "fail_streak": 0,
+   "last_error": null,
+   "last_ok": "2026-12-24T09:09:22.722609+00:00"
   }
  }
 }
